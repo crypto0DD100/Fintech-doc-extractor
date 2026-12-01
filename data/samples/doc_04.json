@@ -43,6 +43,6 @@
     "vat_rate": 20,
     "vat_amount": 85.5,
     "total_ttc": 513.0,
-    "payment_method": "Carte bancaire"
+    "payment_method": "card"
   }
 }

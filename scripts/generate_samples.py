@@ -41,6 +41,8 @@ PRODUCTS = [
     ("Huile olive 1L", 85.0), ("Jus orange", 12.0), ("Tajine poulet", 65.0), ("Sucre 1kg", 9.5),
 ]
 PAYMENTS = ["Especes", "Carte bancaire", "Wallet mobile"]
+PAYMENT_CATEGORY = {"Especes": "cash", "Carte bancaire": "card", "Wallet mobile": "wallet"}
+PAYMENT_LABEL = {v: k for k, v in PAYMENT_CATEGORY.items()}
 
 
 def make_doc(rng: random.Random, idx: int) -> dict:
@@ -66,6 +68,7 @@ def make_doc(rng: random.Random, idx: int) -> dict:
         "vat_amount": vat,
         "total_ttc": round(subtotal + vat, 2),
         "payment_method": rng.choice(PAYMENTS),
+        "payment_method": PAYMENT_CATEGORY[rng.choice(PAYMENTS)],
     }
 
 
@@ -91,7 +94,7 @@ def render(doc: dict, printed_total: float) -> Image.Image:
         (f"Total HT   : {fmt(doc['subtotal_ht'])}", font),
         (f"TVA {doc['vat_rate']}%    : {fmt(doc['vat_amount'])}", font),
         (f"TOTAL TTC  : {fmt(printed_total)}", bold),
-        (f"Paiement : {doc['payment_method']}", font),
+        (f"Paiement : {PAYMENT_LABEL[doc['payment_method']]}", font),
         ("Merci de votre visite", font),
     ]
     img = Image.new("L", (640, 60 + 34 * len(lines)), 255)

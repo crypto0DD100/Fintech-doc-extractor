@@ -43,6 +43,6 @@
     "vat_rate": 10,
     "vat_amount": 28.05,
     "total_ttc": 308.55,
-    "payment_method": "Wallet mobile"
+    "payment_method": "wallet"
   }
 }

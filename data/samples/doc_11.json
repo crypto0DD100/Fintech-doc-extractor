@@ -37,6 +37,6 @@
     "vat_rate": 20,
     "vat_amount": 57.3,
     "total_ttc": 353.8,
-    "payment_method": "Especes"
+    "payment_method": "cash"
   }
 }

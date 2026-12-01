@@ -26,7 +26,9 @@ class FinancialDocument(BaseModel):
     vat_rate: float | None = Field(None, description="VAT rate in percent, e.g. 20")
     vat_amount: float | None = None
     total_ttc: float | None = Field(None, description="Total including VAT (TTC)")
-    payment_method: str | None = Field(None, description="e.g. cash, card, wallet")
+    payment_method: Literal["cash", "card", "wallet", "other"] | None = Field(
+        None, description="Payment category: Especes = cash, Carte bancaire = card, Wallet mobile = wallet"
+    )
 
 
 class ExtractionResult(BaseModel):
