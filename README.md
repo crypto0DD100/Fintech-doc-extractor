@@ -67,12 +67,17 @@ docker run -p 8000:8000 --env-file .env doc-extractor
 
 ## Results
 
-Run both evaluations and fill this table with your numbers.
+12 labeled synthetic documents (6 clean, 6 degraded), Claude Sonnet 5.5.
 
-| Mode | Field accuracy | Routing accuracy | Avg latency | Tokens in / out |
-|------|----------------|------------------|-------------|-----------------|
-| ocr | | | | |
-| vision | | | | |
+| Mode | Field accuracy | Routing accuracy | Avg latency | Tokens in / out | Cost (12 docs) |
+|------|----------------|------------------|-------------|-----------------|----------------|
+| ocr | 64.2% | 58.3% | 4.9 s | 21,725 / 3,732 | about $0.08 |
+| vision | 97.5% | 100% | 3.5 s | 29,593 / 3,523 | about $0.09 |
+
+Findings:
+- OCR text alone fails on degraded photos: Tesseract confidence drops below 60 and dates and totals are lost. Those documents were all routed to human review, so none were auto-approved with missing fields.
+- Sending the image as well as the OCR text fixes this: all fields except payment method are extracted correctly, and the document with a wrong printed total is the only one sent to review.
+- Vision mode uses about 36% more input tokens and costs under 1 cent per document. Latency is similar (the OCR average includes a slow 16 s first call).
 
 ## Data
 
