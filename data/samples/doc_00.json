@@ -1,0 +1,30 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "invoice",
+    "merchant_name": "Pharmacie Anfa Centre",
+    "merchant_ice": "181960013389083",
+    "document_number": "FA-20269928",
+    "date": "2026-08-03",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Lait 1L",
+        "quantity": 2,
+        "unit_price": 7.5,
+        "total": 15.0
+      },
+      {
+        "description": "Cahier A4",
+        "quantity": 2,
+        "unit_price": 12.0,
+        "total": 24.0
+      }
+    ],
+    "subtotal_ht": 39.0,
+    "vat_rate": 20,
+    "vat_amount": 7.8,
+    "total_ttc": 46.8,
+    "payment_method": "Especes"
+  }
+}

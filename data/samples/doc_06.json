@@ -1,0 +1,36 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "invoice",
+    "merchant_name": "Station Oasis",
+    "merchant_ice": "503978514120119",
+    "document_number": "FA-20261399",
+    "date": "2026-07-17",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Tajine poulet",
+        "quantity": 1,
+        "unit_price": 65.0,
+        "total": 65.0
+      },
+      {
+        "description": "Cable USB-C",
+        "quantity": 3,
+        "unit_price": 79.0,
+        "total": 237.0
+      },
+      {
+        "description": "Cafe creme",
+        "quantity": 1,
+        "unit_price": 15.0,
+        "total": 15.0
+      }
+    ],
+    "subtotal_ht": 317.0,
+    "vat_rate": 20,
+    "vat_amount": 63.4,
+    "total_ttc": 380.4,
+    "payment_method": "Carte bancaire"
+  }
+}

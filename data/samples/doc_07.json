@@ -1,0 +1,48 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Cafe Atlas",
+    "merchant_ice": "558497384008110",
+    "document_number": "TK-20266840",
+    "date": "2026-03-14",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Cafe creme",
+        "quantity": 2,
+        "unit_price": 15.0,
+        "total": 30.0
+      },
+      {
+        "description": "Cable USB-C",
+        "quantity": 4,
+        "unit_price": 79.0,
+        "total": 316.0
+      },
+      {
+        "description": "Huile olive 1L",
+        "quantity": 3,
+        "unit_price": 85.0,
+        "total": 255.0
+      },
+      {
+        "description": "Stylo bleu",
+        "quantity": 4,
+        "unit_price": 3.5,
+        "total": 14.0
+      },
+      {
+        "description": "The vert 200g",
+        "quantity": 4,
+        "unit_price": 18.0,
+        "total": 72.0
+      }
+    ],
+    "subtotal_ht": 687.0,
+    "vat_rate": 10,
+    "vat_amount": 68.7,
+    "total_ttc": 755.7,
+    "payment_method": "Especes"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "invoice",
+    "merchant_name": "Tech Store Maarif",
+    "merchant_ice": "748095739405980",
+    "document_number": "FA-20263299",
+    "date": "2026-08-10",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Jus orange",
+        "quantity": 3,
+        "unit_price": 12.0,
+        "total": 36.0
+      },
+      {
+        "description": "Cahier A4",
+        "quantity": 1,
+        "unit_price": 12.0,
+        "total": 12.0
+      },
+      {
+        "description": "Huile olive 1L",
+        "quantity": 4,
+        "unit_price": 85.0,
+        "total": 340.0
+      },
+      {
+        "description": "Lait 1L",
+        "quantity": 2,
+        "unit_price": 7.5,
+        "total": 15.0
+      },
+      {
+        "description": "Tajine poulet",
+        "quantity": 3,
+        "unit_price": 65.0,
+        "total": 195.0
+      }
+    ],
+    "subtotal_ht": 598.0,
+    "vat_rate": 20,
+    "vat_amount": 119.6,
+    "total_ttc": 717.6,
+    "payment_method": "Especes"
+  }
+}

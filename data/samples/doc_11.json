@@ -1,0 +1,42 @@
+{
+  "expected_status": "needs_review",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Librairie Le Savoir",
+    "merchant_ice": "127543654269998",
+    "document_number": "TK-20265104",
+    "date": "2026-06-22",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "The vert 200g",
+        "quantity": 3,
+        "unit_price": 18.0,
+        "total": 54.0
+      },
+      {
+        "description": "Lait 1L",
+        "quantity": 1,
+        "unit_price": 7.5,
+        "total": 7.5
+      },
+      {
+        "description": "Cafe creme",
+        "quantity": 2,
+        "unit_price": 15.0,
+        "total": 30.0
+      },
+      {
+        "description": "Tajine poulet",
+        "quantity": 3,
+        "unit_price": 65.0,
+        "total": 195.0
+      }
+    ],
+    "subtotal_ht": 286.5,
+    "vat_rate": 20,
+    "vat_amount": 57.3,
+    "total_ttc": 353.8,
+    "payment_method": "Especes"
+  }
+}

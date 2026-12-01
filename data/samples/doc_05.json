@@ -1,0 +1,48 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Pharmacie Anfa Centre",
+    "merchant_ice": "982945418337881",
+    "document_number": "TK-20265985",
+    "date": "2026-09-09",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Huile olive 1L",
+        "quantity": 1,
+        "unit_price": 85.0,
+        "total": 85.0
+      },
+      {
+        "description": "Cable USB-C",
+        "quantity": 2,
+        "unit_price": 79.0,
+        "total": 158.0
+      },
+      {
+        "description": "Lait 1L",
+        "quantity": 2,
+        "unit_price": 7.5,
+        "total": 15.0
+      },
+      {
+        "description": "Pain complet",
+        "quantity": 3,
+        "unit_price": 4.0,
+        "total": 12.0
+      },
+      {
+        "description": "Stylo bleu",
+        "quantity": 3,
+        "unit_price": 3.5,
+        "total": 10.5
+      }
+    ],
+    "subtotal_ht": 280.5,
+    "vat_rate": 10,
+    "vat_amount": 28.05,
+    "total_ttc": 308.55,
+    "payment_method": "Wallet mobile"
+  }
+}

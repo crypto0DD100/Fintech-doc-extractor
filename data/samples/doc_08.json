@@ -1,0 +1,42 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Boulangerie Dar Khobz",
+    "merchant_ice": "365359685683890",
+    "document_number": "TK-20266702",
+    "date": "2026-01-23",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Cahier A4",
+        "quantity": 4,
+        "unit_price": 12.0,
+        "total": 48.0
+      },
+      {
+        "description": "Sucre 1kg",
+        "quantity": 4,
+        "unit_price": 9.5,
+        "total": 38.0
+      },
+      {
+        "description": "Huile olive 1L",
+        "quantity": 2,
+        "unit_price": 85.0,
+        "total": 170.0
+      },
+      {
+        "description": "Lait 1L",
+        "quantity": 2,
+        "unit_price": 7.5,
+        "total": 15.0
+      }
+    ],
+    "subtotal_ht": 271.0,
+    "vat_rate": 20,
+    "vat_amount": 54.2,
+    "total_ttc": 325.2,
+    "payment_method": "Carte bancaire"
+  }
+}

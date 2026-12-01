@@ -1,0 +1,36 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "invoice",
+    "merchant_name": "Boulangerie Dar Khobz",
+    "merchant_ice": "640600930374006",
+    "document_number": "FA-20264663",
+    "date": "2026-03-12",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Cable USB-C",
+        "quantity": 4,
+        "unit_price": 79.0,
+        "total": 316.0
+      },
+      {
+        "description": "Huile olive 1L",
+        "quantity": 4,
+        "unit_price": 85.0,
+        "total": 340.0
+      },
+      {
+        "description": "Sucre 1kg",
+        "quantity": 4,
+        "unit_price": 9.5,
+        "total": 38.0
+      }
+    ],
+    "subtotal_ht": 694.0,
+    "vat_rate": 20,
+    "vat_amount": 138.8,
+    "total_ttc": 832.8,
+    "payment_method": "Carte bancaire"
+  }
+}

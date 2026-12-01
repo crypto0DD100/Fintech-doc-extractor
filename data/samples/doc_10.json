@@ -1,0 +1,48 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Boulangerie Dar Khobz",
+    "merchant_ice": "103007672000732",
+    "document_number": "TK-20269175",
+    "date": "2026-03-30",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Sucre 1kg",
+        "quantity": 4,
+        "unit_price": 9.5,
+        "total": 38.0
+      },
+      {
+        "description": "The vert 200g",
+        "quantity": 4,
+        "unit_price": 18.0,
+        "total": 72.0
+      },
+      {
+        "description": "Stylo bleu",
+        "quantity": 3,
+        "unit_price": 3.5,
+        "total": 10.5
+      },
+      {
+        "description": "Tajine poulet",
+        "quantity": 1,
+        "unit_price": 65.0,
+        "total": 65.0
+      },
+      {
+        "description": "Cable USB-C",
+        "quantity": 2,
+        "unit_price": 79.0,
+        "total": 158.0
+      }
+    ],
+    "subtotal_ht": 343.5,
+    "vat_rate": 10,
+    "vat_amount": 34.35,
+    "total_ttc": 377.85,
+    "payment_method": "Especes"
+  }
+}

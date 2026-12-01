@@ -1,0 +1,48 @@
+{
+  "expected_status": "auto_approved",
+  "document": {
+    "document_type": "receipt",
+    "merchant_name": "Epicerie Al Amal",
+    "merchant_ice": "296532831530707",
+    "document_number": "TK-20262710",
+    "date": "2026-01-22",
+    "currency": "MAD",
+    "line_items": [
+      {
+        "description": "Cafe creme",
+        "quantity": 4,
+        "unit_price": 15.0,
+        "total": 60.0
+      },
+      {
+        "description": "Huile olive 1L",
+        "quantity": 1,
+        "unit_price": 85.0,
+        "total": 85.0
+      },
+      {
+        "description": "Sucre 1kg",
+        "quantity": 1,
+        "unit_price": 9.5,
+        "total": 9.5
+      },
+      {
+        "description": "Cahier A4",
+        "quantity": 3,
+        "unit_price": 12.0,
+        "total": 36.0
+      },
+      {
+        "description": "Cable USB-C",
+        "quantity": 3,
+        "unit_price": 79.0,
+        "total": 237.0
+      }
+    ],
+    "subtotal_ht": 427.5,
+    "vat_rate": 20,
+    "vat_amount": 85.5,
+    "total_ttc": 513.0,
+    "payment_method": "Carte bancaire"
+  }
+}
